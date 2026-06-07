@@ -1,0 +1,145 @@
+{
+  "id": "019e991d-42a1-73e0-843c-fbb8b662b299",
+  "startedAt": "2026-06-05T18:48:11.733Z",
+  "endedAt": "2026-06-05T18:48:13.681Z",
+  "endpoint": "search",
+  "formState": {
+    "parseFile": null,
+    "parseFileMeta": null,
+    "extractSetupCompleted": false,
+    "urls": [],
+    "extractSchema": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "company_mission": {
+          "type": "string"
+        },
+        "supports_sso": {
+          "type": "boolean"
+        },
+        "is_open_source": {
+          "type": "boolean"
+        },
+        "is_in_yc": {
+          "type": "boolean"
+        }
+      }
+    },
+    "extractPrompt": "Extract the company details, following the schema.",
+    "enableWebSearch": false,
+    "constrainUrls": false,
+    "options": {
+      "onlyMainContent": true,
+      "parsePDF": true,
+      "stealthMode": false,
+      "excludeTags": [],
+      "includeTags": [],
+      "waitFor": "",
+      "timeout": "",
+      "maxAge": "2 days",
+      "ignoreSitemap": false,
+      "crawlEntireDomain": false,
+      "sitemap": "include",
+      "limit": "10",
+      "maxDepth": "",
+      "excludePaths": [],
+      "includePaths": [],
+      "includeSubdomains": false,
+      "search": "",
+      "scrapeContentFromSearchResults": true,
+      "timeBasedSearch": "",
+      "location": "",
+      "prompt": ""
+    },
+    "formats": [],
+    "sources": [
+      "web"
+    ],
+    "categories": [],
+    "jsonSchema": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "company_name": {
+          "type": "string"
+        },
+        "company_description": {
+          "type": "string"
+        }
+      }
+    },
+    "jsonPrompt": "",
+    "questionPrompt": "",
+    "agent": {},
+    "url": "I want you to get key informations, schedule, copy, from this face book page",
+    "endpoint": "search"
+  },
+  "status": "success",
+  "version": "zR6QoteKOao3tEcJPfGod",
+  "isPreview": false,
+  "web": [
+    {
+      "url": "https://www.facebook.com/help/212802592074644",
+      "title": "Export a copy of your Facebook information | Facebook Help Center",
+      "description": "You can access Export your information in the Your information and permissions section in Accounts Center. Tap Menu in the top right of Facebook. Tap Accounts ...",
+      "position": 1
+    },
+    {
+      "url": "https://www.facebook.com/wrdwtv/posts/what-the-tech-how-to-download-facebook-information-/1385505986956608/",
+      "title": "What the Tech: How to download Facebook information",
+      "description": "Go to Facebook.com/settings * Tap \"Download a copy of your Facebook data.\" * Tap \"Download Archive.\" a zip file will download to your computer. ...",
+      "position": 2
+    },
+    {
+      "url": "https://www.cnbc.com/2018/03/23/how-to-download-a-copy-of-facebook-data-about-you.html",
+      "title": "How to download a copy of Facebook data about you - CNBC",
+      "description": "Go to Facebook.com/settings Tap \"Download a copy of your Facebook data.\" Tap \"Download Archive.\" It might take a few minutes, but Facebook will ...",
+      "position": 3
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xM0_yMKEgzs",
+      "title": "How Do You Access Your Facebook Backup Files? (2025/652)",
+      "description": "Once you have requested your Facebook or Instagram data export, what do you actually do with those downloaded files?",
+      "position": 4
+    },
+    {
+      "url": "https://www.facebook.com/SetupSpawn/videos/how-to-download-your-facebook-data/939852940046690/",
+      "title": "How to Download your Facebook Data",
+      "description": "If you have ever wanted to download everything you have ever done on facebook then check this out. You will be able to retreive your posts, ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.reddit.com/r/facebook/comments/ybs4d1/how_to_download_a_copy_of_your_information_on/",
+      "title": "How to Download a copy of your information on Facebook? - Reddit",
+      "description": "Switch to the profile that you want to download information from, then click your profile photo. Select Settings & privacy, then click Settings ...",
+      "position": 6
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=yE5VGxSqM1I",
+      "title": "How to Export Data from Facebook - Your Ultimate Guide 🛠️",
+      "description": "This video on Facebook data export covers exporting different types of data: ✓Facebook page ... At Coupler.io Academy, we help you make sense of ...",
+      "position": 7
+    },
+    {
+      "url": "https://www.facebook.com/groups/12699105116/posts/10168491249975117/",
+      "title": "How to download and search Facebook group information?",
+      "description": "If you want to download a copy of your information from Facebook, you can use the Download Your Information tool. Go to the top right of ...",
+      "position": 8
+    },
+    {
+      "url": "https://pirg.org/resources/download-your-facebook-data/",
+      "title": "How to request and download your Facebook data - PIRG",
+      "description": "Click on your profile picture in the top right hand corner of the page. ·. · Select what information you would like to download. You can choose ...",
+      "position": 9
+    },
+    {
+      "url": "https://zernio.com/blog/how-to-find-scheduled-posts-on-facebook",
+      "title": "How to Find Scheduled Posts on Facebook [2026] - Pages & Groups",
+      "description": "Find your scheduled Facebook posts in seconds. Works for personal profiles, business pages, and groups. Edit, reschedule, or cancel pending ...",
+      "position": 10
+    }
+  ],
+  "news": [],
+  "images": []
+}

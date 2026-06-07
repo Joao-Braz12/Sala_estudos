@@ -1,0 +1,13 @@
+{
+  "name": "Números & Letras",
+  "short_name": "Números & Letras",
+  "description": "Explicações e apoio ao estudo com resultados.",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#C50036",
+  "icons": [
+    { "src": "Assets/opt/favicon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
